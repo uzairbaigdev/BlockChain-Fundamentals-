@@ -1,0 +1,131 @@
+ASSIGNMENT: BLOCKCHAIN FUNDAMENTALS
+
+Prepared By: Uzair Baig
+Subject: Blockchain Technology
+Date: 16 December 2026
+
+1. What is Blockchain?
+
+Blockchain is a digital technology used to store information and transactions securely across a network of computers.
+
+It stores data in blocks that are connected together, forming a chain. It is decentralized, meaning it does not depend on a single central authority.
+
+2. How Does Blockchain Work?
+
+A user initiates a transaction.
+
+The transaction is shared with the network.
+
+Network participants verify the transaction.
+
+Valid transactions are added to a block.
+
+The network approves the block through a consensus mechanism.
+
+The block is added to the blockchain.
+
+3. Main Features of Blockchain
+
+Decentralization: No single authority controls the entire network.
+
+Transparency: Transactions on public blockchains can be viewed by anyone.
+
+Security: Cryptography helps protect blockchain data.
+
+Immutability: Recorded information is difficult to change without detection.
+
+Distributed Ledger: Data is maintained across multiple computers.
+
+4. Types of Blockchain
+
+Public Blockchain: Open for anyone to participate, such as Bitcoin and Ethereum.
+
+Private Blockchain: Controlled by a specific organization.
+
+Consortium Blockchain: Managed by multiple organizations.
+
+Hybrid Blockchain: Combines public and private blockchain features.
+
+5. What is Cryptography?
+
+Cryptography is the technique of protecting information using mathematical methods.
+
+Important concepts:
+
+Hashing: Converts data into a fixed-length output.
+
+Public Key: A key that can be shared with others.
+
+Private Key: A secret key used to authorize transactions.
+
+Digital Signature: Helps verify that a transaction was authorized by its owner.
+
+6. What is a Consensus Mechanism?
+
+A consensus mechanism allows blockchain participants to agree on valid transactions and the blockchain's state.
+
+Two common types are:
+
+Proof of Work (PoW): Uses computational work to validate and add blocks. Bitcoin uses this mechanism.
+
+Proof of Stake (PoS): Uses validators who stake cryptocurrency to participate in network consensus. Ethereum uses this mechanism.
+
+7. What is Bitcoin?
+
+Bitcoin is a decentralized digital currency introduced in 2009. It uses blockchain technology to enable peer-to-peer transactions without requiring a central financial institution.
+
+8. What is Ethereum?
+
+Ethereum is a decentralized blockchain platform that allows developers to create smart contracts and decentralized applications (DApps).
+
+Its native cryptocurrency is Ether (ETH).
+
+9. What is a Smart Contract?
+
+A smart contract is a program deployed on a blockchain that automatically executes predefined instructions when specific conditions are met.
+
+Smart contracts are commonly used for:
+
+Token creation.
+
+Financial applications.
+
+NFT marketplaces.
+
+Decentralized applications.
+
+10. What is Solidity?
+
+Solidity is a programming language used to develop smart contracts for Ethereum and other EVM-compatible blockchains.
+
+It allows developers to write contract logic, create tokens and build decentralized applications.
+
+11. What is EVM?
+
+EVM stands for Ethereum Virtual Machine. It is the execution environment that runs smart contracts on the Ethereum network.
+
+12. What are DApps?
+
+DApps stands for Decentralized Applications. These applications use blockchain and smart contracts to provide decentralized functionality.
+
+Examples include:
+
+Decentralized exchanges.
+
+NFT marketplaces.
+
+Decentralized finance applications.
+
+13. What are ERC20 and ERC721?
+
+ERC20: A token standard used to create fungible tokens, where each token unit is interchangeable with another.
+
+ERC721: A token standard used to create unique, non-fungible tokens (NFTs).
+
+14. Conclusion
+
+Blockchain is a modern technology that provides a decentralized and secure way to manage digital information and transactions.
+
+Through learning blockchain fundamentals, I have gained an understanding of blockchain architecture, decentralization, cryptography, consensus mechanisms, Bitcoin, Ethereum, smart contracts, Solidity, EVM and decentralized applications.
+
+These fundamentals provide a strong starting point for my journey toward becoming a Blockchain Developer.
